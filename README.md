@@ -12,6 +12,8 @@
 📄 **Full research paper:** [`Lorenzo, Ceed Jennelle [MIT 209] Research Paper.pdf`](./Lorenzo,%20Ceed%20Jennelle%20%5BMIT%20209%5D%20Research%20Paper.pdf)
 📓 **Notebook:** [`MIT 209 FINAL PROJECT.ipynb`](./MIT%20209%20FINAL%20PROJECT.ipynb)
 
+![Correlation between personality traits and illegal drug use](docs/personality-drug-correlation-heatmap.png)
+
 ---
 
 ## 🎯 Research Objectives
@@ -48,6 +50,8 @@
 - **Being male** was significant for 6 of 7 drugs
 - Age group and country (especially the UK) also mattered for several drugs
 
+![How often each factor was a significant predictor across the 7 drugs](docs/significant-predictors-frequency.png)
+
 ### 🤖 Model Performance (predicting any illegal drug use)
 
 | Model | Features | Accuracy | Precision | Recall | F1 |
@@ -56,7 +60,9 @@
 | Random Forest | SS, Oscore, Age 45–54, Male | 70% | 0.75 | 0.80 | 0.77 |
 | **XGBoost** | SS, Oscore, Age 45–54, Male | **76.5%** | **0.79** | **0.87** | **0.83** |
 
-XGBoost performed best using only **4 features**, all selected from the regression results.
+XGBoost performed best using only **4 features**, all selected from the regression results. Openness (Oscore) was its most important feature, followed by sensation seeking (SS):
+
+<p align="center"><img src="docs/xgboost-feature-importance.png" alt="XGBoost feature importance" width="500"/></p>
 
 ## ⚠️ Limitations
 
